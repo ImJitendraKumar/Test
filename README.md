@@ -136,8 +136,5 @@ If `git pull` or a merge shows conflicts:
 
 ---
 
-If you want, I can:
-- Expand any section with examples tailored to your OS or editor.
-- Add a sample .gitignore suitable for this project.
-- Add license and contribution guidelines.
+
 
